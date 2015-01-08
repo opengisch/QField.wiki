@@ -14,7 +14,7 @@ QGIS Mobile can
  * [[Review a list of features|itinerary]]
 
 ## Get an impression
-<p><a href="http://vimeo.com/116231850">QGIS Mobile Preview</a> from <a href="http://vimeo.com/user36168865">OPENGIS.ch</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
+[![QGIS Mobile Preview](https://i.vimeocdn.com/video/502517740_295x166.jpg)](http://vimeo.com/116231850")
 
 # How can I get it?
 
