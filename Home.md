@@ -14,7 +14,7 @@ QGIS Mobile can
  * [[Review a list of features|itinerary]]
 
 ## Get an impression
-<!-- This version of the embed code is no longer supported. Learn more: https://vimeo.com/s/tnm --> <object width="500" height="281"><param name="allowfullscreen" value="true" /><param name="allowscriptaccess" value="always" /><param name="movie" value="http://vimeo.com/moogaloop.swf?clip_id=116231850&amp;force_embed=1&amp;server=vimeo.com&amp;show_title=1&amp;show_byline=1&amp;show_portrait=1&amp;color=00adef&amp;fullscreen=1&amp;autoplay=1&amp;loop=0" /><embed src="http://vimeo.com/moogaloop.swf?clip_id=116231850&amp;force_embed=1&amp;server=vimeo.com&amp;show_title=1&amp;show_byline=1&amp;show_portrait=1&amp;color=00adef&amp;fullscreen=1&amp;autoplay=1&amp;loop=0" type="application/x-shockwave-flash" allowfullscreen="true" allowscriptaccess="always" width="500" height="281"></embed></object> <p><a href="http://vimeo.com/116231850">QGIS Mobile Preview</a> from <a href="http://vimeo.com/user36168865">OPENGIS.ch</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
+<p><a href="http://vimeo.com/116231850">QGIS Mobile Preview</a> from <a href="http://vimeo.com/user36168865">OPENGIS.ch</a> on <a href="https://vimeo.com">Vimeo</a>.</p>
 
 # How can I get it?
 
