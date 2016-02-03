@@ -20,7 +20,7 @@ There is a video demonstrating the possibilities available:
 
 # How can I get it?
 
-We currently have not publicly released any .apk because there are a lot of features still missing that are crucial for efficient and effective field work. We therefore distribute it directly to interested parties (Please [contact us](mailto:info@opengis.ch)). Once we have reached a stage we consider stable, we will release it publicly available.
+[![Get it on Google Play](http://www.ultquiz.co.uk/images/google-play-button.png)](https://play.google.com/store/apps/details?id=ch.opengis.qfield)
 
 # I need optimization for my particular use-case
 
