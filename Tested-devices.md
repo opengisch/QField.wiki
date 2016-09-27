@@ -1,6 +1,5 @@
 <h4>Please note that this page is filled with information we get from users, it is by no means complete nor guaranteed.</h4>
 <h4>Android &gt;4.3 Required</h4>
-<p><span style="line-height: 1.5;">Although the minimal needed android version is 4.0.3, due to an android issue you might encounter (<a href="https://github.com/opengisch/QField/issues/6">QField issue #6</a>) with versions lower than 4.3, we strongly suggest using at least android 4.3.</span></p>
 <h4>Tablets</h4>
 <table>
 <tbody>
@@ -146,5 +145,7 @@
 </tr>
 </tbody>
 </table>
+
+some more devices can be found in the comment section of the old list at http://www.opengis.ch/android-gis/qfield/supported-devices/
 <p><small>* Certain buttons on the identify screen overlap but apart from this glitch it is perfectly usable.</small></p>
 <p>If you could run QField on another device, please let us know (email or comment on this page) so we can update this list.</p>
