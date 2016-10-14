@@ -2,6 +2,7 @@
 - ~~Point digitizing (GPS based and manual)~~ - done
 - ~~Synchronization plugin~~ - done
 - ~~Lines and polygons digitizing (GPS based and manual)~~ done
+- open QGS files on click
 - small screen UI optimization - TBD
 - ~~More data type widgets~~ - done 
 - ~~Georeferenced Pictures~~ - done
