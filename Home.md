@@ -26,5 +26,5 @@ Please [contact us](mailto:info@opengis.ch).
 
 # Can I run it on iPhone/iPad/Windows Mobile/Blackberry/...?
 
-Currently: No.
+Currently: Not yet.
 If you are interested in running it on another operating system, please [contact us](mailto:info@opengis.ch).
