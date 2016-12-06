@@ -14,9 +14,7 @@ QGIS Mobile can
  * [[Review a list of features|itinerary]]
 
 ## Get an impression
-There is a video demonstrating the possibilities available:
-
-[![QGIS Mobile Preview](https://i.vimeocdn.com/video/502517740_295x166.jpg)](http://vimeo.com/116231850)
+https://vimeo.com/channels/qfield
 
 # How can I get it?
 
