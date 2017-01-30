@@ -1,3 +1,5 @@
+Please refer to http://www.qfield.org/docs/development/index.html#make-it-grow
+
 - ~~Android 5 support~~ done
 - ~~Point digitizing (GPS based and manual)~~ - done
 - ~~Synchronization plugin~~ - done
