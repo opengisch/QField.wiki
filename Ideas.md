@@ -9,3 +9,6 @@
 - Sub metric precision (float to double) - TBD
 - Attributes from external instruments (azimuth, inclination,
 distance,...)
+- hybrid offline-online mode to allow working online when the connection is not solid
+- Geometry editing
+- allow user addons
