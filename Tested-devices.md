@@ -119,6 +119,11 @@
 <th>Notes</th>
 </tr>
 <tr>
+<td>Samsung Galaxy S7 Edge</td>
+<td>Works</td>
+<td>Development device</td>
+</tr>
+<tr>
 <td>Samsung Galaxy S4 mini</td>
 <td>Works</td>
 <td>Screen very small*</td>
