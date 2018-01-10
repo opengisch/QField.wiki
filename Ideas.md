@@ -14,4 +14,6 @@ distance,...)
 - hybrid offline-online mode to allow working online when the connection is not solid
 - Geometry editing
 - allow user addons
+- ask for gallery instead of direct camera
+- allow m:n pictures
 - transform gps crosshair to a small arrow when moving to help indicate direction of travel.
