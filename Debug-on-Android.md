@@ -1,21 +1,20 @@
 ## 1. Getting the packages
 
 ### OSGeo4A
-Find the `osgeo4a_version` in the file `opengisch/QField/sdk.conf` ...
-
-... and get the correct package here https://github.com/opengisch/OSGeo4A/releases according to it.
+Download the package you need here https://github.com/opengisch/OSGeo4A/releases according to the `osgeo4a_version`, you can find in the file `opengisch/QField/sdk.conf` ...
 
 ### Android SDK, Android NDK and QT
-Find the path in the `opengisch/OSGeo4A/qt-ndk.txt` and get it there. 
+Download the package you need according to the path in the `opengisch/OSGeo4A/qt-ndk.txt`
 
-Put everything to one folder e.g. looking like this:
+### Put everything together
+Looks e.g. like this:
 ```
-$ ls -l qfield_devenv/
+$ ls -l $HOME/qfield_devenv/
 total 16
-drwxr-xr-x 13 david david 4096 Jan 14  2019 android-ndk
-drwxr-xr-x  9 david david 4096 Sep 30 13:14 android-sdk
-drwxr-xr-x  6 david david 4096 Dez  3 20:08 osgeo4a
-drwxr-xr-x  3 david david 4096 Sep 30 13:13 Qt
+drwxr-xr-x 13 maya maya 4096 Jan 14  2019 android-ndk
+drwxr-xr-x  9 maya maya 4096 Sep 30 13:14 android-sdk
+drwxr-xr-x  6 maya maya 4096 Dez  3 20:08 osgeo4a
+drwxr-xr-x  3 maya maya 4096 Sep 30 13:13 Qt
 ```
 
 ## 2. Configuration in Qt Creator
@@ -26,26 +25,26 @@ Options -> Devices ->
 
 Like e.g.:
 - JDK Location:  `/usr/lib/jvm/java-1.8.0-openjdk-amd64`
-- Android SDK Location:  `/home/david/qfield_devenv/android-sdk`
-- Android NDK Location:  `/home/david/qfield_devenv/android-ndk`
+- Android SDK Location:  `$HOME/qfield_devenv/android-sdk`
+- Android NDK Location:  `$HOME/qfield_devenv/android-ndk`
 
 ### Qt Version
 
 Options -> Kits -> Qt Versions -> 
 
-- qmake location:  `/home/david/qfield_devenv/Qt/5.13.1/android_arm64_v8a/bin/qmake`
+- qmake location:  `$HOME/qfield_devenv/Qt/5.13.1/android_arm64_v8a/bin/qmake`
 
 ### Clang Compilers
 
 Options -> Kits -> Compilers ->
 
 Add C Clang Compiler manually with settings like e.g.:
-- Compiler path:  `/home/david/qfield_devenv/android-ndk/toolchains/llvm/prebuilt/linux-x86_64/bin/clang`
+- Compiler path:  `$HOME/qfield_devenv/android-ndk/toolchains/llvm/prebuilt/linux-x86_64/bin/clang`
 - Plattform codegen flags:  `-target aarch64-linux-android`
 - Plattform linker flags:  `-target aarch64-linux-android`
 
 Add C++ Clang Compiler manually with settings like e.g.:
-- Compiler path:  `/home/david/qfield_devenv/android-ndk/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++`
+- Compiler path:  `$HOME/qfield_devenv/android-ndk/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++`
 - Plattform codegen flags:  `-target aarch64-linux-android`
 - Plattform linker flags:  `-target aarch64-linux-android`
 
