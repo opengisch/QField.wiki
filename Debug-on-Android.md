@@ -52,8 +52,7 @@ Add C++ Clang Compiler manually with settings like e.g.:
 
 Create your Kit accordingly if not created automatically.
 
-![image](/uploads/4dafe5387f04cf7864f07840b376b900/image.png)
-
+![image (1)](https://user-images.githubusercontent.com/28384354/70246000-4a1a3500-1777-11ea-9462-eaabb2c4e255.png)
 
 ## 3. Debugging
 
