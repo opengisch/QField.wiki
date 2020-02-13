@@ -4,7 +4,7 @@
 Download the package you need here https://github.com/opengisch/OSGeo4A/releases according to the `osgeo4a_version`, you can find in the file `opengisch/QField/sdk.conf` ...
 
 ### Android SDK, Android NDK and QT
-Download the package you need according to the path in the `opengisch/OSGeo4A/qt-ndk.txt` or the version in `opengisch/OSGeo4A/Dockerfile` first line `FROM opengisch/qt-ndk:`
+Download the package you need according to the path in the `opengisch/OSGeo4A/qt-ndk.txt` or the version in `opengisch/OSGeo4A/Dockerfile` first line `FROM opengisch/docker-qt-ndk:`
 
 ### Put everything together
 Looks e.g. like this:
