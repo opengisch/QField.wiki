@@ -21,7 +21,7 @@ drwxr-xr-x  3 maya maya 4096 Sep 30 13:13 Qt
 
 ### JDK, NDK and SDK
 
-Options -> Devices -> 
+Options -> Devices -> Android
 
 Like e.g.:
 - JDK Location:  `/usr/lib/jvm/java-1.8.0-openjdk-amd64`
@@ -43,7 +43,7 @@ Add C Clang Compiler manually with settings like e.g.:
 - Plattform codegen flags:  `-target aarch64-linux-android`
 - Plattform linker flags:  `-target aarch64-linux-android`
 
-Add C++ Clang Compiler manually with settings like e.g.:
+Add C++ Clang Compiler manually if needed with settings like e.g.:
 - Compiler path:  `$HOME/qfield_devenv/android-ndk/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++`
 - Plattform codegen flags:  `-target aarch64-linux-android`
 - Plattform linker flags:  `-target aarch64-linux-android`
