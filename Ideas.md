@@ -4,7 +4,7 @@ Please refer to http://www.qfield.org/docs/development/index.html#make-it-grow
 - ~~Point digitizing (GPS based and manual)~~ - done
 - ~~Synchronization plugin~~ - done
 - ~~Lines and polygons digitizing (GPS based and manual)~~ done
-- open QGS files on click
+- ~~open QGS files on click~~ done
 - small screen UI optimization - TBD
 - ~~More data type widgets~~ - done 
 - ~~Georeferenced Pictures~~ - done
