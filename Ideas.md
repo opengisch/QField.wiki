@@ -5,7 +5,7 @@ Please refer to http://www.qfield.org/docs/development/index.html#make-it-grow
 - ~~Synchronization plugin~~ - done
 - ~~Lines and polygons digitizing (GPS based and manual)~~ done
 - ~~open QGS files on click~~ done
-- small screen UI optimization - TBD
+- ~~small screen UI optimization~~ done
 - ~~More data type widgets~~ - done 
 - ~~Georeferenced Pictures~~ - done
 - Sub metric precision (float to double) - TBD
